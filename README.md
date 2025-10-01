@@ -1,70 +1,127 @@
-# Getting Started with Create React App
+AspireNext Assignment - Frontend
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+### Project Overview
 
-## Available Scripts
+AspireNext is a College Dashboard web application that allows users to:
 
-In the project directory, you can run:
+Explore and search for colleges.
 
-### `npm start`
+Add colleges to favorites.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Read and write reviews.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+This repository contains the frontend of the application, built using React.js and styled with Tailwind CSS.
 
-### `npm test`
+ ### Tech Stack
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Frontend: React.js (Functional Components, Hooks)
 
-### `npm run build`
+Routing: React Router DOM
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Styling: Tailwind CSS, Custom CSS
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Icons: React Icons (FontAwesome & Material Icons)
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+State Management: React useState and useEffect
 
-### `npm run eject`
+API Requests: Fetch API
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+ ### Features
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Home Page
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Modern landing page with gradient background.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Highlights features: Smart Search, Real Reviews, Save Favorites.
 
-## Learn More
+“Get Started” button navigates to Colleges page.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Colleges Page
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+List of colleges fetched from backend API.
 
-### Code Splitting
+Add to favorites functionality with alert confirmation.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Display college details: name, location, course, fee.
 
-### Analyzing the Bundle Size
+Favorites Page
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+Lists all favorite colleges for the logged-in user.
 
-### Making a Progressive Web App
+Remove colleges from favorites.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+Displays favorite college details with emoji icons.
 
-### Advanced Configuration
+Responsive Design
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+Fully responsive across mobile, tablet, and desktop.
 
-### Deployment
+Gradient background for modern UI feel.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+###  Getting Started
+1. Clone the repository
+git clone https://github.com/Surya413413/AspireNext-Assignment-frontend.git
+cd AspireNext-Assignment-frontend
 
-### `npm run build` fails to minify
+2. Install dependencies
+npm install
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+3. Run the app locally
+npm start
+
+
+The app will run on http://localhost:3000
+
+Make sure your backend server is running on http://localhost:5000
+
+### Usage
+
+Click “Get Started” on the Home Page to navigate to the Colleges page.
+
+Browse colleges and click the  Favorite button to save them.
+
+View all favorites on the Favorites page and remove if needed.
+
+### API Endpoints (Backend)
+
+The frontend interacts with the backend API:
+
+Endpoint	Method	Description
+/colleges	GET	Fetch all colleges (supports filters)
+/favorites	POST	Add a college to favorites
+/favorites/:user_id	GET	Get all favorites for a user
+/favorites/:user_id/:id	DELETE	Remove a favorite by favorite_id
+###  Styling & UI
+
+Gradient backgrounds for modern look.
+
+Card-based layout for colleges and favorites.
+
+Emoji icons used for visual appeal
+
+### File Structure
+frontend/
+├─ public/
+│  └─ index.html
+├─ src/
+│  ├─ components/
+│  │  └─ CollegeCard.js
+│  ├─ pages/
+│  │  ├─ Home.js
+│  │  ├─ Colleges.js
+│  │  └─ Favorites.js
+│  ├─ App.js
+│  ├─ index.js
+│  └─ App.css
+├─ package.json
+└─ README.md
+
+### Notes
+
+Replace user_id in favorites functions with the logged-in user’s ID when authentication is implemented.
+
+Tailwind CSS is used; you can add custom CSS in App.css for additional styling.
+
+### Author
+
+GitHub: https://github.com/Surya413413
